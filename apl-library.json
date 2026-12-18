@@ -1,0 +1,20 @@
+{
+  "name": "litestar_mcp",
+  "package": "litestar-mcp[a2a]",
+  "version": "1.0.0",
+  "title": "مكتبة litestar_mcp للغة APL",
+  "description": "مكتبة litestar_mcp للغة APL. كلمات عربية للغة APL تلف حزمة litestar_mcp.",
+  "entry": "litestar_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "litestar-mcp[a2a]"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "litestar_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-litestar_mcp"
+}
