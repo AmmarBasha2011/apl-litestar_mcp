@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة litestar_mcp للغة APL
 
 مكتبة litestar_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `litestar_mcp`.
