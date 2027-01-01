@@ -1,6 +1,6 @@
 {
   "name": "litestar_mcp",
-  "package": "litestar-mcp[a2a]",
+  "package": "litestar-mcp",
   "version": "1.0.0",
   "title": "مكتبة litestar_mcp للغة APL",
   "description": "مكتبة litestar_mcp للغة APL. كلمات عربية للغة APL تلف حزمة litestar_mcp.",
